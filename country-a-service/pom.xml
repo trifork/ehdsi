@@ -204,7 +204,7 @@
             <dependency><!-- seal -->
                 <groupId>org.apache.santuario</groupId>
                 <artifactId>xmlsec</artifactId>
-                <version>1.4.8</version>
+                <version>2.2.6</version>
             </dependency>
             <dependency><!-- seal -->
                 <groupId>xml-apis</groupId>
